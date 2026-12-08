@@ -350,12 +350,16 @@ footer .c{display:flex;flex-wrap:wrap;gap:8px 20px}
     const v=n=>(f.elements.namedItem(n).value||'').trim();
     if(!v('name')||!v('contact')){err.textContent='Please add your name and a phone number or email.';err.style.display='block';return;}
     const d=Object.fromEntries(new FormData(f));
-    d._subject='Free profile check request: '+(d.business||d.name);
-    d._template='table';d._captcha='false';
+    delete d._honey;
+    if(f.elements.namedItem('_honey').value)return;
+    d.access_key='1c5e5c9c-3e84-4e68-8ad7-bd521979b48b';
+    d.subject='Free profile check request: '+(d.business||d.name);
+    d.from_name='velocci.ca website';
     btn.disabled=true;btn.textContent='Sending...';
     try{
-      const r=await fetch('https://formsubmit.co/ajax/andrew@velocci.ca',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)});
-      if(!r.ok)throw new Error(r.status);
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)});
+      const j=await r.json();
+      if(!r.ok||!j.success)throw new Error(j.message||r.status);
       f.style.display='none';ok.style.display='block';
     }catch(x){
       err.textContent="That didn't go through. Please call 647-287-6174 or email andrew@velocci.ca.";err.style.display='block';
