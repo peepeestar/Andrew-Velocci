@@ -76,6 +76,9 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 @media(max-width:480px){.cta .btn{flex:1 1 100%}}
 .free{margin-top:16px;font-size:15px;color:var(--on)}
 .free b{color:var(--amb)}
+.trust{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--on)}
+.trust img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--amb)}
+@media(max-width:500px){.map{display:none}}
 .map{position:relative;aspect-ratio:5/4;border-radius:22px;overflow:hidden;background:#12304e;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.08)}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
 .ring{animation:ring 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
@@ -89,9 +92,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
       <p>I manage Google Business Profiles for trades in Markham, Richmond Hill and the GTA, so customers nearby can find you and call.</p>
       <div class="cta">
         <a class="btn fill" href="tel:+16472876174"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 647-287-6174</a>
-        <a class="btn line" href="mailto:andrew@velocci.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email me</a>
+        <a class="btn line" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Get a free profile check</a>
       </div>
       <p class="free"><b>First month free.</b> Month to month, no long-term contract.</p>
+      <div class="trust"><img src="andrew.jpg" alt="" width="40" height="40"><span>Andrew Velocci · Based in Markham · You'll deal with me directly.</span></div>
     </div>
     <div class="map" aria-hidden="true">
       <svg viewBox="0 0 500 400">
@@ -286,13 +290,14 @@ textarea{min-height:100px;resize:vertical}
 .msg h3{font-size:22px;margin-bottom:6px}
 .msg p{color:var(--mute)}
 .err{display:none;font-size:15px;color:#b42318}
+.note{font-size:13px;color:var(--mute);margin-top:-4px}
 </style>
 <section id="contact">
   <div class="wrap contact">
     <div>
-      <div class="kicker">Get started</div>
-      <h2>Let's get your phone ringing.</h2>
-      <p class="sub">Call, email or send a quick message. I'll take a look at your Google listing and tell you what I'd fix first, at no cost.</p>
+      <div class="kicker">Free profile check</div>
+      <h2>Get a free Google profile check.</h2>
+      <p class="sub">Tell me your business name and I'll send you the 3 things I'd fix first. No cost, no obligation.</p>
       <div class="lines">
         <a class="btn fill" href="tel:+16472876174">Call 647-287-6174</a>
         <a class="btn line" href="mailto:andrew@velocci.ca">andrew@velocci.ca</a>
@@ -301,12 +306,14 @@ textarea{min-height:100px;resize:vertical}
     </div>
     <div>
       <form id="f" novalidate>
-        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Your name *<input name="name" required aria-required="true" autocomplete="name"></label>
         <label>Business name<input name="business" autocomplete="organization"></label>
-        <label>Phone or email<input name="contact" required autocomplete="tel"></label>
+        <label>Phone or email *<input name="contact" required aria-required="true" autocomplete="tel"></label>
+        <label>Google listing name or link (optional)<input name="listing" placeholder="e.g. Smith Plumbing, Markham"></label>
         <label>What do you need?<textarea name="message" placeholder="e.g. I'm a plumber in Richmond Hill and want more calls from Google"></textarea></label>
         <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn fill" type="submit" id="send">Send message</button>
+        <button class="btn fill" type="submit" id="send">Get my free check</button>
+        <p class="note">I'll only use your details to reply to you.</p>
         <p class="err" id="err">That didn't go through. Please call 647-287-6174 or email andrew@velocci.ca.</p>
       </form>
       <div class="msg" id="ok" role="status"><h3>Thanks, message sent.</h3><p>I'll get back to you within one business day.</p></div>
@@ -331,7 +338,7 @@ footer .c{display:flex;flex-wrap:wrap;gap:8px 20px}
     <span class="c"><a href="tel:+16472876174">647-287-6174</a><a href="mailto:andrew@velocci.ca">andrew@velocci.ca</a></span>
   </div>
 </footer>
-<div class="bar"><a class="btn fill" href="tel:+16472876174">Call now</a><a class="btn line" href="mailto:andrew@velocci.ca">Email</a></div>
+<div class="bar"><a class="btn fill" href="tel:+16472876174">Call now</a><a class="btn line" href="#contact">Free check</a></div>
 
 <script>
 {
@@ -343,7 +350,7 @@ footer .c{display:flex;flex-wrap:wrap;gap:8px 20px}
     const v=n=>(f.elements.namedItem(n).value||'').trim();
     if(!v('name')||!v('contact')){err.textContent='Please add your name and a phone number or email.';err.style.display='block';return;}
     const d=Object.fromEntries(new FormData(f));
-    d._subject='New enquiry from velocci.ca: '+(d.business||d.name);
+    d._subject='Free profile check request: '+(d.business||d.name);
     d._template='table';d._captcha='false';
     btn.disabled=true;btn.textContent='Sending...';
     try{
@@ -352,7 +359,7 @@ footer .c{display:flex;flex-wrap:wrap;gap:8px 20px}
       f.style.display='none';ok.style.display='block';
     }catch(x){
       err.textContent="That didn't go through. Please call 647-287-6174 or email andrew@velocci.ca.";err.style.display='block';
-      btn.disabled=false;btn.textContent='Send message';
+      btn.disabled=false;btn.textContent='Get my free check';
     }
   });
 }
