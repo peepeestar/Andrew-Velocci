@@ -3,384 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Google Business Profile Management for GTA Trades | Andrew Velocci</title>
-<meta name="description" content="More calls from Google Maps. I manage Google Business Profiles for plumbers, electricians and HVAC companies in Markham, Richmond Hill and the GTA. First month free.">
-<link rel="canonical" href="https://velocci.ca/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F33'/%3E%3Cpath d='M17 17h9l6 20 6-20h9L37 47H27z' fill='%23F5A524'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#0B1F33">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://velocci.ca/">
-<meta property="og:title" content="Get more calls from Google Maps | Andrew Velocci">
-<meta property="og:description" content="Google Business Profile management for trades in Markham, Richmond Hill and the GTA. First month free, then $250 CAD/month.">
+<title>GTA Profile Pros | More calls from Google Maps</title>
+<meta name="description" content="I run your Google listing and build you a website, free. First month free, then $199 a month.">
+<meta property="og:title" content="GTA Profile Pros | More calls from Google Maps">
+<meta property="og:description" content="Free website. First month free. Then $199 a month.">
 <meta property="og:image" content="https://velocci.ca/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-[{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://velocci.ca/#business", "name": "Andrew Velocci", "description": "Google Business Profile management and simple websites for trades businesses in Markham, Richmond Hill, Vaughan, Toronto and the GTA.", "url": "https://velocci.ca/", "image": "https://velocci.ca/og.jpg", "logo": "https://velocci.ca/andrew.jpg", "telephone": "+1-647-287-6174", "email": "andrew@velocci.ca", "priceRange": "$250 CAD/month", "founder": {"@type": "Person", "name": "Andrew Velocci"}, "areaServed": [{"@type": "City", "name": "Markham"}, {"@type": "City", "name": "Richmond Hill"}, {"@type": "City", "name": "Vaughan"}, {"@type": "City", "name": "Toronto"}, {"@type": "City", "name": "Aurora"}, {"@type": "City", "name": "Newmarket"}, {"@type": "City", "name": "Whitchurch-Stouffville"}, {"@type": "City", "name": "Pickering"}, {"@type": "Place", "name": "Greater Toronto Area"}], "knowsAbout": ["Google Business Profile", "Local SEO", "Review management"], "sameAs": ["https://www.facebook.com/profile.php?id=61597120813460"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to give you my password?", "acceptedAnswer": {"@type": "Answer", "text": "No. You add me as a Manager on your Google profile, and you stay the owner. You can remove my access at any time."}}, {"@type": "Question", "name": "What happens with a bad review?", "acceptedAnswer": {"@type": "Answer", "text": "I draft a calm, professional reply and send it to you to approve before anything is posted."}}, {"@type": "Question", "name": "Do you guarantee rankings?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google controls rankings, and anyone who guarantees them isn't being straight with you. I keep your profile active, accurate and complete, which is what Google rewards."}}, {"@type": "Question", "name": "What areas do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "Markham, Richmond Hill, Vaughan, Toronto, Aurora, Newmarket, Stouffville, Pickering and the rest of the GTA."}}, {"@type": "Question", "name": "Can I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Give 14 days' notice. There's no cancellation fee."}}]}]
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: plain, confident, tradesperson-friendly
-   IDEA: a Google Maps listing that rings
-   PICTURE: night map card with your amber pin lifted above the rest
-   COLOUR: deep navy + amber, warm off-white and white
-   LAYOUT: one column, big tap targets, sticky call bar on phones */
-:root{--bg:#fff;--soft:#FAF8F4;--navy:#0B1F33;--ink:#0B1F33;--mute:#5a6473;--line:#e8e3da;--amb:#F5A524;--amb-d:#e0910f;--kick:#9a5a00;--tint:#fdf1da;--on:#c7d2df}
-*{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font:17px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.1;text-wrap:balance}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--amb);transition:background .15s,color .15s;white-space:nowrap;cursor:pointer;font-family:inherit}
-.btn.fill{background:var(--amb);color:var(--navy)}.btn.fill:hover{background:var(--amb-d);border-color:var(--amb-d)}
-.btn.line{color:var(--navy);background:#fff;border-color:var(--navy)}.btn.line:hover{background:var(--soft)}
-.dark .btn.line{color:#fff;background:transparent;border-color:rgba(255,255,255,.7)}.dark .btn.line:hover{background:rgba(255,255,255,.08)}
-.btn svg{width:20px;height:20px;flex:none}
-section{padding:64px 0}
-@media(min-width:800px){section{padding:80px 0}}
-.kicker{color:var(--kick);font-weight:600;font-size:15px;margin-bottom:10px}
-h2{font-size:clamp(28px,4.4vw,40px);margin-bottom:14px}
-.sub{color:var(--mute);max-width:56ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  :root { --ink:#111; --muted:#444; --brand:#0b6e4f; --brand-dark:#084f39; --bg:#fff; --soft:#f2f7f4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         color:var(--ink); background:var(--bg); font-size:20px; line-height:1.5; padding-bottom:84px; }
+  .wrap { max-width:640px; margin:0 auto; padding:0 20px; }
+  header { padding:18px 0; font-weight:800; font-size:18px; letter-spacing:.3px; }
+  header span { color:var(--brand); }
+  h1 { font-size:42px; line-height:1.1; margin:10px 0 14px; }
+  h2 { font-size:28px; line-height:1.2; margin:0 0 14px; }
+  p { margin:0 0 14px; }
+  .lead { font-size:22px; color:var(--muted); }
+  .btn { display:block; text-align:center; text-decoration:none; font-weight:800; font-size:22px;
+         padding:18px; border-radius:12px; margin:10px 0; }
+  .btn-main { background:var(--brand); color:#fff; }
+  .btn-main:hover { background:var(--brand-dark); }
+  .btn-alt { background:#fff; color:var(--brand); border:3px solid var(--brand); }
+  section { padding:34px 0; border-top:1px solid #e5e5e5; }
+  .checks { list-style:none; padding:0; margin:0; }
+  .checks li { padding:10px 0 10px 40px; position:relative; font-size:22px; }
+  .checks li::before { content:"✓"; position:absolute; left:0; top:8px; color:var(--brand); font-weight:900; font-size:26px; }
+  .price { background:var(--soft); border-radius:16px; padding:24px; text-align:center; }
+  .price .big { font-size:40px; font-weight:900; margin:4px 0; }
+  .steps { padding-left:0; list-style:none; counter-reset:s; margin:0; }
+  .steps li { counter-increment:s; padding:10px 0 10px 52px; position:relative; font-size:22px; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:8px; width:38px; height:38px;
+         border-radius:50%; background:var(--brand); color:#fff; font-weight:900; text-align:center; line-height:38px; }
+  .me { display:flex; gap:18px; align-items:center; }
+  .me img { width:120px; height:120px; border-radius:50%; object-fit:cover; flex:none; }
+  footer { padding:30px 0; color:var(--muted); font-size:16px; border-top:1px solid #e5e5e5; }
+  footer a { color:var(--muted); }
+  .sticky { position:fixed; left:0; right:0; bottom:0; background:#fff; border-top:1px solid #ddd; padding:10px 16px; }
+  .sticky a { margin:0 auto; max-width:600px; padding:14px; font-size:20px; }
 </style>
 </head>
 <body>
+<div class="wrap">
+  <header>GTA <span>Profile Pros</span></header>
 
-<style>
-header{position:sticky;top:0;z-index:20;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:Manrope,sans-serif;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em}
-.logo span{color:var(--amb)}
-.hcall{display:none}
-@media(min-width:700px){.hcall{display:inline-flex;min-height:42px;padding:0 18px;font-size:15px}}
-</style>
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top">Velocci<span>.</span></a>
-    <a class="btn fill hcall" href="tel:+16472876174">Call 647-287-6174</a>
-  </div>
-</header>
+  <h1>More calls from Google Maps.</h1>
+  <p class="lead">I run your Google listing <strong>and build you a website, free</strong>, so more people near you call you.</p>
+  <p><strong>First month free.</strong></p>
+  <a class="btn btn-main" href="tel:+16472876174">Call 647-287-6174</a>
+  <a class="btn btn-alt" href="https://calendar.app.google/8i3qeBDhNdtwbxQ36">Book a 15-minute call</a>
 
-<style>
-.hero{padding:44px 0 60px;background:var(--navy);color:#fff}
-.hero .wrap{display:grid;gap:36px;align-items:center}
-@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr}.hero{padding:88px 0}}
-.hero h1{font-size:clamp(36px,6.4vw,58px);font-weight:800;letter-spacing:-.02em}
-.hero h1 em{font-style:normal;color:var(--amb)}
-.hero p{margin-top:18px;font-size:18px;color:var(--on);max-width:44ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-@media(max-width:480px){.cta .btn{flex:1 1 100%}}
-.free{margin-top:16px;font-size:15px;color:var(--on)}
-.free b{color:var(--amb)}
-.trust{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--on)}
-.trust img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--amb)}
-@media(max-width:500px){.map{display:none}}
-.map{position:relative;aspect-ratio:5/4;border-radius:22px;overflow:hidden;background:#12304e;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.08)}
-.map svg{position:absolute;inset:0;width:100%;height:100%}
-.ring{animation:ring 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
-@keyframes ring{0%,70%,100%{transform:rotate(0)}75%{transform:rotate(-12deg)}80%{transform:rotate(12deg)}85%{transform:rotate(-8deg)}90%{transform:rotate(6deg)}}
-</style>
-<main id="top">
-<section class="hero dark">
-  <div class="wrap">
-    <div>
-      <h1>Get more calls from <em>Google Maps.</em></h1>
-      <p>I manage Google Business Profiles for trades in Markham, Richmond Hill and the GTA, so customers nearby can find you and call.</p>
-      <div class="cta">
-        <a class="btn fill" href="tel:+16472876174"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 647-287-6174</a>
-        <a class="btn line" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Get a free profile check</a>
-      </div>
-      <p class="free"><b>First month free.</b> Month to month, no long-term contract.</p>
-      <div class="trust"><img src="andrew.jpg" alt="" width="40" height="40"><span>Andrew Velocci · Based in Markham · You'll deal with me directly.</span></div>
-    </div>
-    <div class="map" aria-hidden="true">
-      <svg viewBox="0 0 500 400">
-        <g stroke="#1f4569" stroke-width="14" fill="none"><path d="M-10 120 H520"/><path d="M-10 290 H520"/><path d="M140 -10 V410"/><path d="M360 -10 V410"/><path d="M-20 420 L520 30" stroke-width="10"/></g>
-        <g fill="#173a5c"><rect x="20" y="20" width="100" height="80" rx="8"/><rect x="160" y="140" width="180" height="130" rx="8"/><rect x="380" y="140" width="110" height="130" rx="8"/><rect x="20" y="310" width="100" height="80" rx="8"/><rect x="380" y="310" width="110" height="80" rx="8"/></g>
-        <g fill="#4d6c8c"><path d="M70 200c-8 0-14 6-14 14 0 11 14 24 14 24s14-13 14-24c0-8-6-14-14-14z"/><path d="M430 60c-8 0-14 6-14 14 0 11 14 24 14 24s14-13 14-24c0-8-6-14-14-14z"/><path d="M290 330c-8 0-14 6-14 14 0 11 14 24 14 24s14-13 14-24c0-8-6-14-14-14z"/></g>
-        <ellipse cx="250" cy="258" rx="34" ry="9" fill="#000" opacity=".35"/>
-        <path d="M250 120c-30 0-52 22-52 52 0 40 52 86 52 86s52-46 52-86c0-30-22-52-52-52z" fill="#F5A524"/>
-        <circle cx="250" cy="172" r="20" fill="#0B1F33"/>
-        <g class="ring"><rect x="196" y="40" width="108" height="56" rx="14" fill="#fff"/><circle cx="226" cy="68" r="13" fill="#F5A524"/><path d="M221 62c0 7 5 12 11 12l2-3-3-2-2 1c-2-1-4-3-5-5l1-2-2-3z" fill="#0B1F33"/><rect x="250" y="58" width="38" height="7" rx="3.5" fill="#0B1F33"/><rect x="250" y="71" width="26" height="7" rx="3.5" fill="#c7d2df"/><path d="M243 96l7 9 7-9z" fill="#fff"/></g>
-      </svg>
-    </div>
-  </div>
-</section>
+  <section>
+    <h2>What I do every month</h2>
+    <ul class="checks">
+      <li>Build you a simple website, free</li>
+      <li>Answer every review</li>
+      <li>Post 4 times on your Google profile</li>
+      <li>Keep your hours, services and photos right</li>
+      <li>Send you a 1-page report</li>
+    </ul>
+  </section>
 
-<style>
-.inc{display:grid;gap:14px;margin-top:32px}
-@media(min-width:700px){.inc{grid-template-columns:1fr 1fr}}
-.item{display:flex;gap:16px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff}
-.ico{flex:none;width:44px;height:44px;border-radius:12px;background:var(--tint);color:#8a5200;display:grid;place-items:center}
-.ico svg{width:22px;height:22px}
-.item h3{font-size:18px;margin-bottom:4px}
-.item p{color:var(--mute);font-size:16px}
-</style>
-<section id="included">
-  <div class="wrap">
-    <div class="kicker">What's included</div>
-    <h2>Your Google profile, handled every month</h2>
-    <p class="sub">Most customers check your Google listing before they call. I keep yours active and accurate, so you can stay on the job.</p>
-    <div class="inc">
-      <div class="item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><h3>Every review answered</h3><p>Responses to every review within 2 business days. That builds trust with customers and supports your local visibility.</p></div></div>
-      <div class="item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><div><h3>4 Google posts a month</h3><p>Fresh posts about your services, seasonal offers and recent jobs. They help show Google and customers that you're open for business.</p></div></div>
-      <div class="item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div><h3>Hours, services &amp; photos kept accurate</h3><p>Correct hours, service areas, categories and photos, so customers never call a closed business or the wrong number.</p></div></div>
-      <div class="item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><div><h3>One-page monthly report</h3><p>Calls, direction requests, website clicks and reviews, all on one plain page. You'll see what your listing is bringing in.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<style>
-.rep{margin-top:32px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -34px rgba(15,23,42,.35)}
-.rep-h{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding:18px 22px;background:var(--navy);color:#fff}
-.rep-h b{font-family:Manrope,sans-serif;font-size:18px}
-.rep-h span{font-size:14px;color:var(--on)}
-.rep-h .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;padding:4px 10px;border-radius:999px;background:var(--amb);color:var(--navy)}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(min-width:800px){.kpis{grid-template-columns:repeat(5,minmax(0,1fr))}}
-.kpi{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.kpi:last-child{grid-column:1/-1}
-@media(min-width:800px){.kpi:last-child{grid-column:auto}}
-.kpi .v{font-family:Manrope,sans-serif;font-weight:800;font-size:32px;line-height:1.1}
-.kpi .l{font-size:14px;color:var(--mute);margin-top:4px}
-.kpi .d{font-size:13px;color:#0b7a3e;font-weight:600;margin-top:6px}
-.rep-f{padding:16px 22px;font-size:15px;color:var(--mute);background:var(--soft)}
-</style>
-<section id="report" style="padding-top:0">
-  <div class="wrap">
-    <div class="kicker">What you get each month</div>
-    <h2>A report you can read in a minute</h2>
-    <p class="sub">Every month you get one page that shows what your Google profile did for you. Here's an example.</p>
-    <div class="rep">
-      <div class="rep-h"><div><b>Sample Plumbing Co.</b> <span>· Monthly Google profile report</span></div><span class="tag">SAMPLE</span></div>
-      <div class="kpis">
-        <div class="kpi"><div class="v">38</div><div class="l">Calls from Google</div><div class="d">+9 vs last month</div></div>
-        <div class="kpi"><div class="v">52</div><div class="l">Direction requests</div><div class="d">+6 vs last month</div></div>
-        <div class="kpi"><div class="v">61</div><div class="l">Website clicks</div><div class="d">+11 vs last month</div></div>
-        <div class="kpi"><div class="v">7/7</div><div class="l">New reviews answered</div><div class="d">All within 2 days</div></div>
-        <div class="kpi"><div class="v">4</div><div class="l">Posts published</div><div class="d">On schedule</div></div>
-      </div>
-      <div class="rep-f"><b>Next month:</b> Add water-heater job photos and post a frozen-pipe tip.</div>
-    </div>
-  </div>
-</section>
-
-<style>
-.price{background:var(--navy);color:#fff;border-radius:24px;padding:36px 24px;display:grid;gap:22px;align-items:center}
-@media(min-width:800px){.price{grid-template-columns:1fr auto;padding:52px 56px}}
-.price .kicker{color:var(--amb)}
-.price h2{color:#fff;margin-bottom:8px}
-.price p{color:var(--on);max-width:46ch}
-.amt{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(48px,8vw,68px);line-height:1;white-space:nowrap}
-.amt small{display:block;font-size:18px;font-weight:600;color:var(--on);margin-top:6px}
-.price ul{list-style:none;margin-top:14px;display:grid;gap:6px;font-size:16px}
-.price li::before{content:"✓ ";font-weight:700;color:var(--amb)}
-.amt{color:var(--amb)}
-</style>
-<section id="price" style="padding-top:0">
-  <div class="wrap">
+  <section>
     <div class="price">
+      <p>First month free. Then</p>
+      <p class="big">$199 a month</p>
+      <p>Website included. No setup fee.<br>Cancel anytime with 14 days' notice.<br>Stay 3 months and the website is yours to keep.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Book a 15-minute call</li>
+      <li>Add me as a manager on your Google profile</li>
+      <li>I build your website and run your profile. You get more calls.</li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="me">
+      <img src="andrew.jpg" alt="Andrew Velocci">
       <div>
-        <div class="kicker">Simple pricing</div>
-        <h2>First month free. Then one flat rate.</h2>
-        <p>No setup fee. Month to month, no long-term contract.</p>
-        <ul><li>Everything above, every month</li><li>Cancel with 14 days' notice</li></ul>
+        <h2>Hi, I'm Andrew.</h2>
+        <p>I help GTA trades get found on Google. You always own your profile.</p>
       </div>
-      <div class="amt">$250<small>CAD / month</small></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<style>
-.steps{display:grid;gap:14px;margin-top:32px;counter-reset:s}
-@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
-.step{padding:26px 24px;border-radius:16px;background:var(--soft);border:1px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--amb);color:var(--navy);font-family:Manrope,sans-serif;font-weight:800;margin-bottom:14px}
-.step h3{font-size:18px;margin-bottom:6px}
-.step p{color:var(--mute);font-size:16px}
-.also{margin-top:28px;padding:18px 22px;border:1px dashed #d6cfc2;border-radius:14px;color:var(--mute);font-size:16px}
-.also b{color:var(--ink)}
-</style>
-<section id="how" style="padding-top:0">
-  <div class="wrap">
-    <div class="kicker">How it works</div>
-    <h2>Three simple steps</h2>
-    <div class="steps">
-      <div class="step"><h3>Add me as a Manager</h3><p>You add me as a Manager on your Google profile. I never need your password, and you stay the owner.</p></div>
-      <div class="step"><h3>15-minute call</h3><p>We go over your services, areas and the kind of jobs you want more of.</p></div>
-      <div class="step"><h3>I run it, you approve</h3><p>I handle the day-to-day. Anything sensitive, like a tricky review reply, goes to you first.</p></div>
-    </div>
-    <p class="also"><b>No website?</b> I also build simple, fast, mobile-friendly websites for clients who need one.</p>
-  </div>
-</section>
+  <section>
+    <h2>Not sure yet?</h2>
+    <p>Get a free check. I'll send you the 3 things I'd fix first.</p>
+    <a class="btn btn-alt" href="mailto:andrew@velocci.ca?subject=Free%20Google%20profile%20check&body=Business%20name%3A%0APhone%3A">Get my free check</a>
+  </section>
 
-<!-- CASE STUDY: add after first client, then remove the hidden attribute.
-<section id="results" hidden>
-  <div class="wrap">
-    <div class="kicker">Results</div>
-    <h2>[Client] in [Area]: [result]</h2>
-    <p class="sub">[Short before/after story]</p>
-  </div>
-</section>
--->
-
-<style>
-.about{display:grid;gap:24px;align-items:center}
-@media(min-width:800px){.about{grid-template-columns:220px 1fr;gap:48px}}
-.photo{width:180px;height:180px;border-radius:50%;object-fit:cover;display:block;border:5px solid #fff;box-shadow:0 0 0 3px var(--amb),0 20px 40px -24px rgba(15,23,42,.5)}
-@media(min-width:800px){.photo{width:210px;height:210px}}
-.about p+p{margin-top:12px}
-.about p{color:var(--mute);max-width:62ch}
-.about p.lead{color:var(--ink);font-size:19px}
-</style>
-<section id="about" style="background:var(--soft)">
-  <div class="wrap about">
-    <img class="photo" src="andrew.jpg" alt="Andrew Velocci" width="210" height="210" loading="lazy">
-    <div>
-      <div class="kicker">About me</div>
-      <h2>Hi, I'm Andrew.</h2>
-      <p class="lead">I'm a local marketer based in Markham, and I treat your Google profile like a project with deadlines.</p>
-      <p>I've spent 10 years delivering projects on time and writing clear, polished material for senior executives. I bring that same reliability and attention to detail to your listing, along with hands-on skills in local SEO, copywriting, Google and Meta ads, and reporting.</p>
-      <p>You get one person who answers the phone, does what he says and shows you the results every month.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.faq{display:grid;gap:12px;margin-top:28px;max-width:820px}
-details{border:1px solid var(--line);border-radius:14px;background:#fff}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font-weight:600;font-size:17px;min-height:56px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--tint);color:#8a5200;display:grid;place-items:center;font-size:20px;font-weight:700;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 20px 18px;color:var(--mute)}
-summary:focus-visible{outline:3px solid #f7c66b;outline-offset:2px;border-radius:14px}
-</style>
-<style>
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.chips a{padding:9px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:15px;font-weight:600;background:#fff}
-.chips a:hover{border-color:var(--amb)}
-</style>
-<section id="areas" style="padding-top:0">
-  <div class="wrap">
-    <div class="kicker">Areas and trades</div>
-    <h2>Where I work and who I work with</h2>
-    <div class="chips"><a href="/markham">Markham</a><a href="/richmond-hill">Richmond Hill</a><a href="/vaughan">Vaughan</a><a href="/toronto">Toronto</a></div>
-    <div class="chips"><a href="/plumbers">Plumbers</a><a href="/electricians">Electricians</a><a href="/hvac">HVAC companies</a><a href="/roofers">Roofers</a><a href="/garage-door-companies">Garage door companies</a></div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <div class="kicker">Questions</div>
-    <h2>Common questions</h2>
-    <div class="faq">
-      <details><summary>Do I need to give you my password?</summary><p>No. You add me as a Manager on your Google profile, and you stay the owner. You can remove my access at any time.</p></details>
-      <details><summary>What happens with a bad review?</summary><p>I draft a calm, professional reply and send it to you to approve before anything is posted.</p></details>
-      <details><summary>Do you guarantee rankings?</summary><p>No. Google controls rankings, and anyone who guarantees them isn't being straight with you. I keep your profile active, accurate and complete, which is what Google rewards.</p></details>
-      <details><summary>What areas do you serve?</summary><p>Markham, Richmond Hill, Vaughan, Toronto, Aurora, Newmarket, Stouffville, Pickering and the rest of the GTA.</p></details>
-      <details><summary>Can I cancel?</summary><p>Yes. Give 14 days' notice. There's no cancellation fee.</p></details>
-    </div>
-  </div>
-</section>
-
-<style>
-.contact{display:grid;gap:32px}
-@media(min-width:900px){.contact{grid-template-columns:1fr 1fr;gap:56px}}
-.lines{display:grid;gap:12px;margin-top:24px;max-width:360px}
-.lines .btn{justify-content:flex-start;width:100%}
-.area{margin-top:20px;font-size:15px;color:var(--mute)}
-form{display:grid;gap:14px;padding:24px;border:1px solid var(--line);border-radius:18px;background:#fff}
-label{font-size:14px;font-weight:600;display:grid;gap:6px}
-input,textarea{font:16px Inter,sans-serif;padding:13px 14px;border:1px solid #d6cfc2;border-radius:10px;width:100%;color:var(--ink);background:#fff}
-input:focus,textarea:focus,.btn:focus-visible{outline:3px solid #f7c66b;outline-offset:1px;border-color:var(--navy)}
-textarea{min-height:100px;resize:vertical}
-.hp{position:absolute;left:-9999px}
-.msg{display:none;padding:28px 24px;border-radius:18px;background:var(--tint);border:1px solid #f3d49a}
-.msg h3{font-size:22px;margin-bottom:6px}
-.msg p{color:var(--mute)}
-.err{display:none;font-size:15px;color:#b42318}
-.note{font-size:13px;color:var(--mute);margin-top:-4px}
-</style>
-<section id="contact">
-  <div class="wrap contact">
-    <div>
-      <div class="kicker">Free profile check</div>
-      <h2>Get a free Google profile check.</h2>
-      <p class="sub">Tell me your business name and I'll send you the 3 things I'd fix first. No cost, no obligation.</p>
-      <div class="lines">
-        <a class="btn fill" href="tel:+16472876174">Call 647-287-6174</a>
-        <a class="btn line" href="mailto:andrew@velocci.ca">andrew@velocci.ca</a> <a class="btn line" href="https://calendar.app.google/8i3qeBDhNdtwbxQ36" target="_blank" rel="noopener">Book a 15-min call</a>
-      </div>
-      <p class="area">Serving Markham, Richmond Hill and the GTA.</p>
-    </div>
-    <div>
-      <form id="f" novalidate>
-        <label>Your name *<input name="name" required aria-required="true" autocomplete="name"></label>
-        <label>Business name<input name="business" autocomplete="organization"></label>
-        <label>Phone or email *<input name="contact" required aria-required="true" autocomplete="tel"></label>
-        <label>Google listing name or link (optional)<input name="listing" placeholder="e.g. Smith Plumbing, Markham"></label>
-        <label>What do you need?<textarea name="message" placeholder="e.g. I'm a plumber in Richmond Hill and want more calls from Google"></textarea></label>
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn fill" type="submit" id="send">Get my free check</button>
-        <p class="note">I'll only use your details to reply to you.</p>
-        <p class="err" id="err">That didn't go through. Please call 647-287-6174 or email andrew@velocci.ca.</p>
-      </form>
-      <div class="msg" id="ok" role="status"><h3>Thanks, message sent.</h3><p>I'll get back to you within one business day.</p></div>
-    </div>
-  </div>
-</section>
-</main>
-
-<style>
-footer{background:var(--navy);padding:32px 0 104px;font-size:15px;color:var(--on)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-footer a{text-decoration:none;color:#fff;font-weight:600}footer a:hover{color:var(--amb)}
-footer .c{display:flex;flex-wrap:wrap;gap:8px 20px}
-@media(min-width:700px){footer{padding-bottom:32px}}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(15,23,42,.08)}
-.bar .btn{min-height:48px;padding:0 10px}
-@media(min-width:700px){.bar{display:none}}
-</style>
-<footer>
-  <div class="wrap">
-    <span>© <span id="yr">2026</span> Andrew Velocci · Google Business Profile management · GTA</span>
-    <span class="c"><a href="tel:+16472876174">647-287-6174</a><a href="mailto:andrew@velocci.ca">andrew@velocci.ca</a></span>
-  </div>
-</footer>
-<div class="bar"><a class="btn fill" href="tel:+16472876174">Call now</a><a class="btn line" href="#contact">Free check</a></div>
-
-<script>
-{
-  document.getElementById('yr').textContent=new Date().getFullYear();
-  const f=document.getElementById('f'),btn=document.getElementById('send'),err=document.getElementById('err'),ok=document.getElementById('ok');
-  f.addEventListener('submit',async e=>{
-    e.preventDefault();
-    err.style.display='none';
-    const v=n=>(f.elements.namedItem(n).value||'').trim();
-    if(!v('name')||!v('contact')){err.textContent='Please add your name and a phone number or email.';err.style.display='block';return;}
-    const d=Object.fromEntries(new FormData(f));
-    delete d._honey;
-    if(f.elements.namedItem('_honey').value)return;
-    d.access_key='1c5e5c9c-3e84-4e68-8ad7-bd521979b48b';
-    d.subject='Free profile check request: '+(d.business||d.name);
-    d.from_name='velocci.ca website';
-    btn.disabled=true;btn.textContent='Sending...';
-    try{
-      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)});
-      const j=await r.json();
-      if(!r.ok||!j.success)throw new Error(j.message||r.status);
-      f.style.display='none';ok.style.display='block';
-    }catch(x){
-      err.textContent="That didn't go through. Please call 647-287-6174 or email andrew@velocci.ca.";err.style.display='block';
-      btn.disabled=false;btn.textContent='Get my free check';
-    }
-  });
-}
-</script>
+  <footer>
+    Andrew Velocci · GTA Profile Pros<br>
+    48 Avoca Drive, Markham, ON L3R 8Y2<br>
+    <a href="tel:+16472876174">647-287-6174</a> · <a href="mailto:andrew@velocci.ca">andrew@velocci.ca</a>
+  </footer>
+</div>
+<div class="sticky"><a class="btn btn-main" href="tel:+16472876174">Call Andrew: 647-287-6174</a></div>
 </body>
 </html>
